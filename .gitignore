@@ -1,0 +1,61 @@
+# ===========================
+# Data Science .gitignore
+# ===========================
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Environment ---
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS generated files ---
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Large data files (>50MB) ---
+# Uncomment if any data files are too large for GitHub
+# *.csv
+# *.xlsx
+# *.parquet
+# data/raw/*.csv
+
+# --- Model artifacts (usually too large) ---
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+saved_models/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+
+# --- Claude Code memory (internal, not for publishing) ---
+.claude/
